@@ -135,153 +135,168 @@ window.STUDIO_MONTHS["2026-12"] = {
   "connections": [
     {
       "name": "Hemal",
-      "initial": "S.",
+      "initial": "Shah",
       "title": "Founder & Promoter",
       "company": "Advanov Pharma Pvt Ltd",
       "category": "owner",
       "why": "Pharma founder in Ahmedabad: the business-owner family profile you want to grow.",
       "note": "Hi Hemal, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Hemal%20Advanov%20Pharma%20Pvt%20Ltd"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Hemal%20Advanov%20Pharma%20Pvt%20Ltd",
+      "linkedin": "https://www.linkedin.com/in/hemal-shah-137b228"
     },
     {
       "name": "Kushal",
-      "initial": "S.",
+      "initial": "Sanghvi",
       "title": "Promoter & Managing Director",
       "company": "Adiance Technologies Pvt. Ltd.",
       "category": "owner",
       "why": "Tech promoter running an established company.",
       "note": "Hi Kushal, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Kushal%20Adiance%20Technologies%20Pvt.%20Ltd."
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Kushal%20Adiance%20Technologies%20Pvt.%20Ltd.",
+      "linkedin": "https://www.linkedin.com/in/kushalvmukti"
     },
     {
       "name": "Rahul",
-      "initial": "S.",
+      "initial": "Shah",
       "title": "Promoter & Director",
       "company": "HEC Infra Projects Ltd",
       "category": "owner",
       "why": "Promoter of a listed infrastructure company; likely to value business and family wealth separation.",
       "note": "Hi Rahul, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Rahul%20HEC%20Infra%20Projects%20Ltd"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Rahul%20HEC%20Infra%20Projects%20Ltd",
+      "linkedin": "https://www.linkedin.com/in/rahul-shah-2181ab112"
     },
     {
       "name": "Rajeev",
-      "initial": "G.",
+      "initial": "Goel",
       "title": "Promoter Director",
       "company": "GD Steel Craft",
       "category": "owner",
       "why": "Manufacturing promoter: a classic business owner mixing personal and business finances.",
       "note": "Hi Rajeev, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Rajeev%20GD%20Steel%20Craft"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Rajeev%20GD%20Steel%20Craft",
+      "linkedin": "https://www.linkedin.com/in/rajeev-goel-391825228"
     },
     {
       "name": "Ramesh",
-      "initial": "L.",
+      "initial": "Lohar",
       "title": "Founder & Owner",
       "company": "R+R Architects",
       "category": "owner",
       "why": "Founder of a professional practice with a strong local network.",
       "note": "Hi Ramesh, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Ramesh%20R%2BR%20Architects"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Ramesh%20R%2BR%20Architects",
+      "linkedin": "https://www.linkedin.com/in/ramesh-lohar-114386168"
     },
     {
       "name": "Abhishek",
-      "initial": "G.",
+      "initial": "Gupta",
       "title": "Co-Founder & Promoter",
       "company": "Travrse Media",
       "category": "owner",
       "why": "Younger founder at the wealth-building stage.",
       "note": "Hi Abhishek, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Abhishek%20Travrse%20Media"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Abhishek%20Travrse%20Media",
+      "linkedin": "https://www.linkedin.com/in/kehsihbag"
     },
     {
-      "name": "Shah",
-      "initial": "R.",
+      "name": "Rakshit",
+      "initial": "Shah",
       "title": "Owner & Founder",
       "company": "Shah Audio Infotech Pvt. Ltd.",
       "category": "owner",
       "why": "Ahmedabad business owner running an established company.",
-      "note": "Hi Shah, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Shah%20Shah%20Audio%20Infotech%20Pvt.%20Ltd."
+      "note": "Hi Rakshit, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Shah%20Shah%20Audio%20Infotech%20Pvt.%20Ltd.",
+      "linkedin": "https://www.linkedin.com/in/shah-rakshit-4ba2b421"
     },
     {
       "name": "Lalji",
-      "initial": "G.",
+      "initial": "Goltar",
       "title": "Promoter & Director",
       "company": "DEK & Mavericks Green Energy Limited",
       "category": "owner",
       "why": "Promoter in a growing sector (green energy).",
       "note": "Hi Lalji, I came across your profile and admire what you've built. I work with business-owner families in Ahmedabad on long-term wealth and would be glad to connect and exchange perspectives.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Lalji%20DEK%20%26%20Mavericks%20Green%20Energy%20Limited"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Lalji%20DEK%20%26%20Mavericks%20Green%20Energy%20Limited",
+      "linkedin": "https://www.linkedin.com/in/lalji-goltar-19a59535a"
     },
     {
       "name": "Dhwanil",
-      "initial": "S.",
+      "initial": "Shah",
       "title": "Partner, Chartered Accountant",
       "company": "Mahendra N. Shah & Co.",
       "category": "ca",
       "why": "CA firm partner: potential referral partner for business-owner clients.",
       "note": "Hi Dhwanil, I work with families and business owners in Ahmedabad on wealth management, and I value working closely with CAs. Would be glad to connect and stay in touch.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Dhwanil%20Mahendra%20N.%20Shah%20%26%20Co."
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Dhwanil%20Mahendra%20N.%20Shah%20%26%20Co.",
+      "linkedin": "https://www.linkedin.com/in/dhwanil-shah-575038181"
     },
     {
       "name": "Kavisha",
-      "initial": "S.",
+      "initial": "Shah",
       "title": "Partner, Chartered Accountant",
       "company": "Dhirajlal Shah & Co.",
       "category": "ca",
       "why": "CA firm partner: potential referral partner.",
       "note": "Hi Kavisha, I work with families and business owners in Ahmedabad on wealth management, and I value working closely with CAs. Would be glad to connect and stay in touch.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Kavisha%20Dhirajlal%20Shah%20%26%20Co."
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Kavisha%20Dhirajlal%20Shah%20%26%20Co.",
+      "linkedin": "https://www.linkedin.com/in/kavisha-shah-2703501aa"
     },
     {
       "name": "Anuj",
-      "initial": "S.",
+      "initial": "Sikchi",
       "title": "Partner",
       "company": "Sikchi & Thakkar (Chartered Accountants)",
       "category": "ca",
       "why": "CA partner serving businesses.",
       "note": "Hi Anuj, I work with families and business owners in Ahmedabad on wealth management, and I value working closely with CAs. Would be glad to connect and stay in touch.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Anuj%20Sikchi%20%26%20Thakkar%20(Chartered%20Accountants)"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Anuj%20Sikchi%20%26%20Thakkar%20(Chartered%20Accountants)",
+      "linkedin": "https://www.linkedin.com/in/anuj-sikchi-a9a67725"
     },
     {
       "name": "Abhay",
-      "initial": "R.",
+      "initial": "Raval",
       "title": "Chartered Accountant",
       "company": "Singhania & Co.",
       "category": "ca",
       "why": "Practising CA: good for tax-planning collaboration.",
       "note": "Hi Abhay, I work with families and business owners in Ahmedabad on wealth management, and I value working closely with CAs. Would be glad to connect and stay in touch.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Abhay%20Singhania%20%26%20Co."
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Abhay%20Singhania%20%26%20Co.",
+      "linkedin": "https://www.linkedin.com/in/abhay-raval"
     },
     {
       "name": "Zankrut",
-      "initial": "S.",
+      "initial": "Shukla",
       "title": "Consultant Surgeon",
       "company": "Aashka Hospitals Ltd.",
       "category": "doctor",
       "why": "Consultant surgeon: doctors are a priority segment.",
       "note": "Hi Dr. Zankrut, I work with doctors and professional families in Ahmedabad on long-term wealth and protection planning. I'd be glad to connect and share useful perspectives from time to time.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Zankrut%20Aashka%20Hospitals%20Ltd."
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Zankrut%20Aashka%20Hospitals%20Ltd.",
+      "linkedin": "https://www.linkedin.com/in/dr-zankrut-shukla-487b26b0"
     },
     {
       "name": "Dipak",
-      "initial": "B.",
+      "initial": "Betai",
       "title": "Consultant Surgeon, Neurosciences",
       "company": "Sterling Hospitals",
       "category": "doctor",
       "why": "Senior specialist at a leading Ahmedabad hospital.",
       "note": "Hi Dr. Dipak, I work with doctors and professional families in Ahmedabad on long-term wealth and protection planning. I'd be glad to connect and share useful perspectives from time to time.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Dipak%20Sterling%20Hospitals"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Dipak%20Sterling%20Hospitals",
+      "linkedin": "https://www.linkedin.com/in/dipak-betai-6ba60133"
     },
     {
       "name": "Jayant",
-      "initial": "J.",
+      "initial": "Jhala",
       "title": "Senior Consultant Surgeon",
       "company": "Kaizen Hospital",
       "category": "doctor",
       "why": "Senior consultant: established professional family.",
       "note": "Hi Dr. Jayant, I work with doctors and professional families in Ahmedabad on long-term wealth and protection planning. I'd be glad to connect and share useful perspectives from time to time.",
-      "search": "https://www.linkedin.com/search/results/people/?keywords=Jayant%20Kaizen%20Hospital"
+      "search": "https://www.linkedin.com/search/results/people/?keywords=Jayant%20Kaizen%20Hospital",
+      "linkedin": "https://www.linkedin.com/in/jayant-jhala-231499361"
     }
   ]
 };
