@@ -121,65 +121,26 @@
     el.querySelectorAll('[data-pc]').forEach(c => c.onchange = () => { const d = store.get(key) || {}; d[c.dataset.pc] = c.checked; store.set(key, d); renderPeople(filter); });
   }
 
-  // ---------- Share with Roshan (inbox) ----------
-  function resizeImage(file, max = 1600) {
-    return new Promise((res, rej) => {
-      const r = new FileReader();
-      r.onload = () => {
-        const img = new Image();
-        img.onload = () => {
-          const k = Math.min(1, max / Math.max(img.width, img.height));
-          const c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
-          c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
-          res({ name: file.name.replace(/\.[^.]+$/, '') + '.jpg', data: c.toDataURL('image/jpeg', 0.86).split(',')[1] });
-        };
-        img.onerror = rej; img.src = r.result;
-      };
-      r.onerror = rej; r.readAsDataURL(file);
-    });
-  }
+  // ---------- Share with Roshan ----------
   function renderInbox() {
     const el = $('#inbox'), cfg = window.STUDIO_CONFIG || {};
-    const sent = store.get('jd-sent') || [];
     el.innerHTML = `<h2>Share with Roshan</h2>
       <p class="sub">Add anything that could become a post: something you learned today, a question a client asked, an experience, or new photos. Every note helps the next month's content sound more like you.</p>
-      <div class="card form">
-        <label>What is it?</label>
-        <div class="weeksel" id="kind">${['Daily learning', 'Client question', 'Client experience', 'Market view', 'Personal moment', 'Photos only', 'Other'].map((k, i) => `<button type="button" data-k="${esc(k)}" class="${i === 0 ? 'on' : ''}">${k}</button>`).join('')}</div>
-        <label for="txt">Your note</label>
-        <textarea id="txt" rows="6" placeholder="For example: A client asked me today whether to stop her SIP because markets fell. Here's what I told her..."></textarea>
-        <p class="hint">Please don't include client names, phone numbers, account details or exact amounts.</p>
-        <label for="ph">Photos (optional)</label>
-        <input id="ph" type="file" accept="image/*" multiple>
-        <div id="thumbs" class="thumbs"></div>
-        <label class="inline"><input type="checkbox" id="ok" checked> Okay to use this in a LinkedIn post</label>
-        <div class="actions"><button class="btn" id="send">Send to Roshan</button></div>
-        <div id="status" class="status"></div>
+      <div class="share">
+        <div class="card sharecard">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#12233F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+          <h3>My notes</h3>
+          <p>Add a line or two whenever something comes up: a learning, a client question, an experience or a view on the markets. Newest notes on top.</p>
+          <a class="btn" href="${cfg.notesUrl}" target="_blank" rel="noopener">Open my notes</a>
+        </div>
+        <div class="card sharecard">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#12233F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M21 17l-5-5-8 7"/></svg>
+          <h3>Upload photos</h3>
+          <p>Office, client meetings, events, travel or casual photos. On your phone, open the folder in the Google Drive app, tap <b>+</b>, then <b>Upload</b>.</p>
+          <a class="btn" href="${cfg.photosUrl}" target="_blank" rel="noopener">Open photo folder</a>
+        </div>
       </div>
-      ${sent.length ? `<h3 class="mini">Recently sent from this device</h3><div class="sentlist">${sent.slice(0, 10).map(s => `<div class="sent"><b>${esc(s.kind)}</b> · ${esc(s.when)}${s.photos ? ` · ${s.photos} photo(s)` : ''}<div>${esc(s.text.slice(0, 160))}${s.text.length > 160 ? '…' : ''}</div></div>`).join('')}</div>` : ''}`;
-    let kind = 'Daily learning';
-    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { kind = b.dataset.k; el.querySelectorAll('[data-k]').forEach(x => x.classList.toggle('on', x === b)); });
-    const ph = $('#ph', el);
-    ph.onchange = () => { $('#thumbs', el).innerHTML = [...ph.files].slice(0, 10).map(f => `<img src="${URL.createObjectURL(f)}">`).join(''); };
-    $('#send', el).onclick = async () => {
-      const text = $('#txt', el).value.trim(), files = [...ph.files].slice(0, 10), st = $('#status', el);
-      if (!text && !files.length) { st.textContent = 'Please write a note or add a photo.'; st.className = 'status err'; return; }
-      if (!cfg.inboxUrl) { st.textContent = 'Sending isn\'t switched on yet. Please share this with Roshan on WhatsApp for now.'; st.className = 'status err'; return; }
-      const btn = $('#send', el); btn.disabled = true; btn.textContent = 'Sending…'; st.textContent = ''; st.className = 'status';
-      try {
-        const photos = [];
-        for (const f of files) photos.push(await resizeImage(f));
-        const payload = { key: cfg.inboxKey, kind, text, okToUse: $('#ok', el).checked, photos };
-        await fetch(cfg.inboxUrl, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) });
-        const list = store.get('jd-sent') || [];
-        list.unshift({ kind, text, photos: photos.length, when: new Date().toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) });
-        store.set('jd-sent', list.slice(0, 30));
-        renderInbox(); const s2 = $('#status'); s2.textContent = 'Sent. Thank you, Jay!'; s2.className = 'status ok';
-      } catch (e) {
-        btn.disabled = false; btn.textContent = 'Send to Roshan';
-        st.textContent = 'Something went wrong. Please check your internet connection and try again.'; st.className = 'status err';
-      }
-    };
+      <p class="hint" style="margin-top:4px">Both open in Google Drive with your Google account. Please don't include client names, phone numbers, account details or exact amounts.</p>`;
   }
 
   function renderAll() { renderPlan(); renderIdeas(0); renderPeople(); }
