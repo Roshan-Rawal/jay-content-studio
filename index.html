@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Jay Desai · LinkedIn Content Studio</title>
+<style>
+@font-face{font-family:'Inter';src:url(assets/fonts/Inter-Regular.otf);font-weight:400;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/fonts/Inter-Medium.otf);font-weight:500;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/fonts/Inter-SemiBold.otf);font-weight:600;font-display:swap}
+@font-face{font-family:'Inter';src:url(assets/fonts/Inter-Bold.otf);font-weight:700;font-display:swap}
+@font-face{font-family:'Lora';src:url(assets/fonts/Lora-Variable.ttf);font-weight:400 700;font-display:swap}
+@font-face{font-family:'Lora';src:url(assets/fonts/Lora-Italic-Variable.ttf);font-weight:400 700;font-style:italic;font-display:swap}
+:root{--navy:#12233F;--deep:#0B1830;--gold:#C8A15A;--goldsoft:#F4ECDD;--cream:#F8F5EF;--ink:#1D2433;--muted:#6B7280;--line:#E6E1D6;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+.serif{font-family:'Lora',Georgia,serif}
+a{color:var(--navy)}
+header{background:var(--navy);color:#fff;padding:28px 20px 0}
+.wrap{max-width:1080px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:16px}
+.brand img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--gold)}
+.brand h1{font-family:'Lora',serif;font-size:24px;font-weight:600;line-height:1.2}
+.brand p{color:#C9D1E0;font-size:14px}
+.logo{display:inline-flex}.logo img{height:48px;width:auto;border:0;border-radius:0}
+@media (max-width:760px){.logo{display:none}}
+nav{display:flex;gap:4px;margin-top:24px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{background:none;border:0;color:#C9D1E0;font:600 14px 'Inter',sans-serif;padding:12px 16px;border-radius:10px 10px 0 0;cursor:pointer;white-space:nowrap}
+nav button.on{background:var(--cream);color:var(--navy)}
+main{padding:28px 20px 60px}
+section{display:none}section.on{display:block}
+.intro{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;margin-bottom:24px;font-size:15px}
+.intro b{color:var(--navy)}
+h2{font-family:'Lora',serif;color:var(--navy);font-size:26px;font-weight:600;margin-bottom:6px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:22px;box-shadow:0 1px 2px rgba(18,35,63,.04)}
+.post{display:grid;grid-template-columns:360px 1fr}
+.post .media{background:var(--goldsoft);padding:18px}
+.post .media img{width:100%;border-radius:10px;display:block;box-shadow:0 4px 14px rgba(18,35,63,.12)}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip img{flex:0 0 86%;scroll-snap-align:start}
+.strip-hint{font-size:12px;color:var(--muted);margin-top:6px;text-align:center}
+.post .body{padding:20px 22px 22px;min-width:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.date{font-weight:700;color:var(--navy);font-size:15px}
+.chip{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--goldsoft);color:#8A6A2F}
+.chip.n{background:#E8ECF4;color:var(--navy)}
+.post h3{font-family:'Lora',serif;font-size:20px;color:var(--navy);margin-bottom:12px;font-weight:600}
+.caption{white-space:pre-wrap;font-size:14.5px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:14px 16px;max-height:260px;overflow:auto}
+.caption.open{max-height:none}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{font:600 13px 'Inter',sans-serif;border-radius:9px;padding:9px 14px;border:1px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn.ok{background:#1F7A4D;border-color:#1F7A4D}
+.check{margin-top:12px;font-size:13px;background:#FFF8E8;border:1px solid #F0DDB0;border-radius:9px;padding:9px 12px;color:#6B5320}
+.idea{padding:20px 22px}
+.idea .trend{font-family:'Lora',serif;font-size:19px;color:var(--navy);font-weight:600;margin:6px 0 8px}
+.idea .why{font-size:14.5px;margin-bottom:10px}
+.idea .src{font-size:13px;color:var(--muted);margin-bottom:12px}
+.weeksel{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.weeksel button{font:600 13px 'Inter',sans-serif;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer}
+.weeksel button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.progress{font-size:14px;color:var(--navy);font-weight:600;margin-bottom:16px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.person{padding:18px;display:flex;flex-direction:column;margin:0}
+.person.done{opacity:.6}
+.person .nm{font-weight:700;color:var(--navy);font-size:16px}
+.person .tt{font-size:13.5px;color:var(--ink)}
+.person .co{font-size:13.5px;color:var(--muted);margin-bottom:8px}
+.person .why{font-size:13px;margin-bottom:10px}
+.person .note{font-size:13px;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:12px;flex:1}
+.person label{font-size:13px;display:flex;gap:8px;align-items:center;margin-top:10px;cursor:pointer;color:var(--navy);font-weight:600}
+.guide .card{padding:20px 22px}
+.guide h3{font-family:'Lora',serif;color:var(--navy);font-size:19px;margin-bottom:10px;font-weight:600}
+.guide ol,.guide ul{padding-left:20px;font-size:14.5px}
+.guide li{margin-bottom:6px}
+footer{text-align:center;font-size:12.5px;color:var(--muted);padding:24px 20px 40px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media (max-width:760px){.post{grid-template-columns:1fr}.post .media{padding:14px}.brand h1{font-size:20px}}
+.monthbar{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.monthbar label{font-size:13px;font-weight:600;color:var(--muted)}
+.monthbar select{font:600 15px 'Inter',sans-serif;color:var(--navy);padding:9px 34px 9px 14px;border:1px solid var(--line);border-radius:10px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2312233F' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 12px center;appearance:none;cursor:pointer}
+.btn.sm{padding:6px 12px;font-size:12.5px;margin-left:8px;vertical-align:middle}
+.check.grey{background:#F4F6FA;border-color:#E3E7EF;color:#374151}
+.form{padding:22px}
+.form label{display:block;font-weight:600;color:var(--navy);font-size:14px;margin:14px 0 8px}
+.form label.inline{display:flex;gap:8px;align-items:center;font-weight:500}
+.form textarea{width:100%;font:15px/1.5 'Inter',sans-serif;border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--cream);resize:vertical}
+.form input[type=file]{font:14px 'Inter',sans-serif}
+.hint{font-size:12.5px;color:var(--muted);margin-top:6px}
+.thumbs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.thumbs img{width:72px;height:72px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.status{margin-top:12px;font-size:14px;font-weight:600}
+.status.ok{color:#1F7A4D}.status.err{color:#B42318}
+.btn:disabled{opacity:.6;cursor:default}
+h3.mini{font-family:'Lora',serif;color:var(--navy);font-size:18px;margin:26px 0 10px;font-weight:600}
+.sent{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:13.5px}
+.sent div{color:var(--muted);margin-top:2px}
+</style>
+
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <img src="assets/jay.jpg" alt="Jay Desai">
+      <div style="flex:1"><h1>Jay Desai · LinkedIn Content Studio</h1><p>Jay Desai, CFP® · Founder, WealthKare</p></div>
+      <span class="logo"><img src="assets/logo.png" alt="WealthKare"></span>
+    </div>
+    <nav id="tabs">
+      <button data-t="plan" class="on">Monthly plan</button>
+      <button data-t="ideas">Ideas for next week</button>
+      <button data-t="people">People to connect</button>
+      <button data-t="inbox">Share with Roshan</button>
+      <button data-t="guide">How it works</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="plan" class="on"><p class="sub">Loading…</p></section>
+  <section id="ideas"></section>
+  <section id="people"></section>
+  <section id="inbox"></section>
+  <section id="guide" class="guide">
+    <h2>How it works</h2>
+    <p class="sub">Everything for your LinkedIn in one place. Posting is always done by you.</p>
+    <div class="card"><h3>Every month</h3><ol>
+      <li>Around the 25th, we plan the next month together.</li>
+      <li>The new month appears under <b>Monthly plan</b>: every post with its image and caption, the carousel, and The Wealth Lens newsletter. Use the month menu to look back at earlier months.</li>
+      <li>Copy each caption, download the image, and post on Mondays and Thursdays at 9:00 am IST.</li>
+    </ol></div>
+    <div class="card"><h3>Every Friday</h3><ol>
+      <li>New ideas for the coming week appear under <b>Ideas for next week</b>, based on what is happening in markets and personal finance.</li>
+      <li>If an idea fits better than a scheduled post, copy its caption and use it instead.</li>
+    </ol></div>
+    <div class="card"><h3>On the 1st of every month</h3><ol>
+      <li>15 new people to connect with appear under <b>People to connect</b>.</li>
+      <li>Tap <b>Find on LinkedIn</b>, open the right profile, click Connect, then "Add a note" and paste the suggested message. Tick <b>Connected</b> to keep track.</li>
+    </ol></div>
+    <div class="card"><h3>Anytime</h3><ol>
+      <li>Use <b>Share with Roshan</b> to send a learning, a client question, an experience or new photos.</li>
+      <li>These go straight into next month's planning, so the content keeps getting more personal.</li>
+    </ol></div>
+    <div class="card"><h3>Before you post or change anything</h3><ul>
+      <li>No promised or predicted returns, and no comments on specific schemes' performance.</li>
+      <li>Keep the mutual fund disclaimer on any post about mutual funds or SIPs.</li>
+      <li>Client stories stay anonymous: no names, amounts or identifying details.</li>
+      <li>Avoid stock tips, rumours, politics and religious topics.</li>
+      <li>Check any market figure against its source before posting.</li>
+    </ul></div>
+  </section>
+</main>
+<footer>Prepared by Exposit Immersive Solutions · Roshan Rawal · +91 76230 72273</footer>
+<div class="toast" id="toast">Copied</div>
+<script src="app.js"></script>
+</body>
+</html>
