@@ -1,6 +1,92 @@
 // Weekly ideas. A new week is added at the TOP of this list every Friday.
 window.WEEKLY_IDEAS = [
   {
+    week: "28 December 2026 – 3 January 2027",
+    published: "Friday, 25 December 2026",
+    ideas: [
+      {
+        trend: "Nifty and Sensex lost almost 2% in the week to 24 December, their worst week since 23 October, and were down 3.3% for the month so far",
+        why: "A weak week right before the new year is when 'Should I pause my SIP?' calls start. A calm Monday post that puts a 2–3% dip in perspective fits the investor-psychology pillar and the year-end review mood.",
+        source: { label: "Business Recorder (Reuters): Indian shares post worst week in 2 months, 24 Dec 2026", url: "https://www.brecorder.com/news/40455175/indian-shares-post-worst-week-in-2-months-on-rate-oil-woes" },
+        replaces: "dec-28",
+        caption: `The Nifty and Sensex lost almost 2% this week, their weakest week since October. For December so far, both are down about 3.3%.
+
+The reasons in the news: global interest rate expectations, crude oil around $90 a barrel and a weaker rupee.
+
+When the year ends on a soft note, I usually get a few calls asking the same thing: "Kya SIP rok dein?"
+
+Here's how I'd look at a week like this:
+
+→ A 2–3% dip is a normal part of investing in equities. It will happen many times over a long investing life.
+→ The money you need in the next year or two shouldn't be in equities in the first place. If it is, that's an asset allocation question, not a market question.
+→ Your goals didn't change this week. Your child's education date and your retirement age are exactly where they were on Monday.
+
+If your plan was built for bad weeks before the bad week arrived, there's nothing to do except stay the course and review as scheduled.
+
+How do you usually react when markets have a weak week: check daily, or look away?
+
+#InvestorPsychology #SIP #AssetAllocation #WealthKare
+
+Mutual fund investments are subject to market risks, read all scheme related documents carefully.
+AMFI-registered Mutual Fund Distributor | ARN-84505`
+      },
+      {
+        trend: "SEBI's board decided on 22 December that the physical gold and silver behind mutual fund gold and silver ETFs must be held through a SEBI-registered Vault Manager",
+        why: "Gold and silver ETFs saw heavy inflows this year, and many investors don't know what actually stands behind a unit. A plain explainer builds trust and follows naturally from last week's gold-and-silver theme.",
+        source: { label: "Upstox: SEBI board meeting decisions, 22 Dec 2026", url: "https://upstox.com/news/personal-finance/financial-regulations/sebi-board-meeting-market-regulator-sets-75-investor-consent-rule-for-ai-fs-mandates-registered-vault-managers-for-gold-and-silver-et-fs/article-205476/" },
+        replaces: "",
+        caption: `When you buy a unit of a gold or silver ETF, what do you actually own?
+
+The answer: a share in real, physical metal held on behalf of the fund.
+
+At its board meeting on 22 December, SEBI decided that this physical gold and silver must now be held through a SEBI-registered Vault Manager. Earlier, custodians could use any other person for that safekeeping.
+
+For investors, it's a quiet but useful change: the metal behind your units sits with a regulated entity.
+
+It's also a good reminder of a simple habit. Before you invest in anything, ask:
+
+→ What exactly am I buying?
+→ Who holds it, and who regulates them?
+→ What role does it play in my overall asset allocation?
+
+Samajh ke invest karo, sun ke nahi.
+
+Did you know what stood behind a gold ETF unit before reading this?
+
+#GoldETF #SEBI #InvestorEducation #WealthKare
+
+Mutual fund investments are subject to market risks, read all scheme related documents carefully.
+AMFI-registered Mutual Fund Distributor | ARN-84505`
+      },
+      {
+        trend: "SEBI's 22 December board meeting approved a revamped SME IPO framework, including a higher profit criterion (₹3 crore three-year average) and a lower minimum application of ₹1 lakh instead of ₹2 lakh",
+        why: "Business owners and professionals in Ahmedabad often get SME IPO tips on WhatsApp. A lower ticket size makes these issues easier to apply for, so a calm reminder about risk, liquidity and position size is timely.",
+        source: { label: "Vinod Kothari Consultants: Key decisions from SEBI's board meeting, Dec 2026", url: "https://vinodkothari.com/2026/12/ending-2026-with-a-regulatory-refresh-key-decisions-from-sebis-board-meeting/" },
+        replaces: "",
+        caption: `SEBI has approved changes to how SME IPOs work.
+
+Among them: companies will need a higher average profit to qualify, and the minimum application amount for investors comes down from ₹2 lakh to ₹1 lakh.
+
+A lower ticket size makes it easier to apply. That's exactly why it's worth pausing before you do.
+
+In Ahmedabad, SME IPO tips travel fast. "Bhai, is issue mein apply kar do, sab kar rahe hain" is a line many of us have heard on WhatsApp.
+
+A few questions I'd ask before applying for any SME IPO:
+
+→ Do I understand this business, or only the buzz around it?
+→ Small companies can be harder to sell quickly. Could I stay invested if I had to?
+→ If this money fell sharply, would it affect any family goal?
+→ How much of my total portfolio is in ideas like this?
+
+Opportunity is fine. Concentration without a plan is not.
+
+Have you ever applied for an IPO mainly because of a forwarded message?
+
+#SMEIPO #SEBI #InvestorPsychology #WealthKare`
+      }
+    ]
+  },
+  {
     week: "21 – 27 December 2026",
     published: "Friday, 18 December 2026",
     ideas: [
